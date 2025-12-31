@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - moda shop</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- AOS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-container">
+            <a href="../index.html" class="logo">👗 moda shop</a>
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="products.html">Produits</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" title="Mon panier">🛒<span class="cart-badge">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1 data-aos="fade-down">Notre Collection Complète</h1>
+        <p data-aos="fade-up">Découvrez tous nos vêtements de mode</p>
+    </section>
+
+    <!-- SECTION FILTRES -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Filtrer par Catégorie</h2>
+            <div style="text-align: center; margin-bottom: 2rem;" data-aos="fade-up">
+                <button onclick="filterProducts('all')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #667eea; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#764ba2'" onmouseout="this.style.background='#667eea'">Tous</button>
+                <button onclick="filterProducts('t-shirts')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">T-Shirts</button>
+                <button onclick="filterProducts('pantalons')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">Pantalons</button>
+                <button onclick="filterProducts('sweats')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">Sweats</button>
+                <button onclick="filterProducts('chemises')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">Chemises</button>
+                <button onclick="filterProducts('robes')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">Robes</button>
+                <button onclick="filterProducts('blousons')" style="padding: 10px 20px; margin: 5px; border: none; border-radius: 5px; background: #3498db; color: white; cursor: pointer; font-weight: bold; transition: all 0.3s ease;" onmouseover="this.style.background='#2980b9'" onmouseout="this.style.background='#3498db'">Blousons</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PRODUITS -->
+    <section class="section">
+        <div class="container">
+            <div class="products-grid">
+                <div class="product-card" data-aos="zoom-in" data-category="t-shirts">
+                    <div class="product-image"><img src="../images/T-shirt_classiqueprenium.png" alt="T-Shirt Classique Premium"></div>
+                    <div class="product-content">
+                        <span class="product-category">T-Shirt</span>
+                        <h3 class="product-name">T-Shirt Classique Premium</h3>
+                        <p class="product-description">100% coton, confortable et durable</p>
+                        <div class="product-price">$29.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (245 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="t-shirts">
+                    <div class="product-image"><img src="../images/t-shirt_imprimé.png" alt="T-Shirt Imprimé"></div>
+                    <div class="product-content">
+                        <span class="product-category">T-Shirt</span>
+                        <h3 class="product-name">T-Shirt Imprimé</h3>
+                        <p class="product-description">Design unique et original</p>
+                        <div class="product-price">$34.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (198 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="t-shirts">
+                    <div class="product-image"><img src="../images/T-shirt_athletic.png" alt="T-Shirt Athlétique"></div>
+                    <div class="product-content">
+                        <span class="product-category">T-Shirt</span>
+                        <h3 class="product-name">T-Shirt Athlétique</h3>
+                        <p class="product-description">Parfait pour le sport et le fitness</p>
+                        <div class="product-price">$39.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (167 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="pantalons">
+                    <div class="product-image"><img src="../images/Jeans_Slim_Fit.png" alt="Jeans Slim Fit"></div>
+                    <div class="product-content">
+                        <span class="product-category">Pantalon</span>
+                        <h3 class="product-name">Jeans Slim Fit</h3>
+                        <p class="product-description">Coupe moderne, confortable au quotidien</p>
+                        <div class="product-price">$59.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (189 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="pantalons">
+                    <div class="product-image"><img src="../images/Jeans_Large_Loose.png" alt="Jeans Large Loose"></div>
+                    <div class="product-content">
+                        <span class="product-category">Pantalon</span>
+                        <h3 class="product-name">Jeans Large Loose</h3>
+                        <p class="product-description">Style streetwear confortable</p>
+                        <div class="product-price">$54.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (143 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="pantalons">
+                    <div class="product-image"><img src="../images/Chino_Premium.png" alt="Chino Premium"></div>
+                    <div class="product-content">
+                        <span class="product-category">Pantalon</span>
+                        <h3 class="product-name">Chino Premium</h3>
+                        <p class="product-description">Élégant pour toutes occasions</p>
+                        <div class="product-price">$64.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (201 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="sweats">
+                    <div class="product-image"><img src="../images/Sweat_à_Capuche_Cozy.png" alt="Sweat à Capuche Cozy"></div>
+                    <div class="product-content">
+                        <span class="product-category">Sweat</span>
+                        <h3 class="product-name">Sweat à Capuche Cozy</h3>
+                        <p class="product-description">Parfait pour l'automne et l'hiver</p>
+                        <div class="product-price">$49.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (312 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="sweats">
+                    <div class="product-image"><img src="../images/Sweat_Polaire_Chaud.png" alt="Sweat Polaire Chaud"></div>
+                    <div class="product-content">
+                        <span class="product-category">Sweat</span>
+                        <h3 class="product-name">Sweat Polaire Chaud</h3>
+                        <p class="product-description">Isolant thermique haute performance</p>
+                        <div class="product-price">$59.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (276 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="sweats">
+                    <div class="product-image"><img src="../images/Sweat_Oversized_Décontracté.png" alt="Sweat Oversized Décontracté"></div>
+                    <div class="product-content">
+                        <span class="product-category">Sweat</span>
+                        <h3 class="product-name">Sweat Oversized Décontracté</h3>
+                        <p class="product-description">Coupe ample et relaxante</p>
+                        <div class="product-price">$44.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (289 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="chemises">
+                    <div class="product-image"><img src="../images/Chemise_Élégante.png" alt="Chemise Élégante"></div>
+                    <div class="product-content">
+                        <span class="product-category">Chemise</span>
+                        <h3 class="product-name">Chemise Élégante</h3>
+                        <p class="product-description">Parfaite pour le travail ou les sorties</p>
+                        <div class="product-price">$39.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (156 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="chemises">
+                    <div class="product-image"><img src="../images/Chemise_Blanche_Classique.png" alt="Chemise Blanche Classique"></div>
+                    <div class="product-content">
+                        <span class="product-category">Chemise</span>
+                        <h3 class="product-name">Chemise Blanche Classique</h3>
+                        <p class="product-description">Intemporelle et polyvalente</p>
+                        <div class="product-price">$34.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (234 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="chemises">
+                    <div class="product-image"><img src="../images/chemise_carreaux.png" alt="Chemise Carreaux"></div>
+                    <div class="product-content">
+                        <span class="product-category">Chemise</span>
+                        <h3 class="product-name">Chemise Carreaux</h3>
+                        <p class="product-description">Style casual chic</p>
+                        <div class="product-price">$44.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (187 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="robes">
+                    <div class="product-image"><img src="../images/Robe_d'Été_Fluide.png" alt="Robe d'Été Fluide"></div>
+                    <div class="product-content">
+                        <span class="product-category">Robe</span>
+                        <h3 class="product-name">Robe d'Été Fluide</h3>
+                        <p class="product-description">Légère et élégante pour l'été</p>
+                        <div class="product-price">$54.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (278 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="robes">
+                    <div class="product-image"><img src="../images/Robe_de_Soirée_Élégante.png" alt="Robe de Soirée Élégante"></div>
+                    <div class="product-content">
+                        <span class="product-category">Robe</span>
+                        <h3 class="product-name">Robe de Soirée Élégante</h3>
+                        <p class="product-description">Parfaite pour les occasions spéciales</p>
+                        <div class="product-price">$89.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (145 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="robes">
+                    <div class="product-image"><img src="../images/Robe_Bohème_Colorée.png" alt="Robe Bohème Colorée"></div>
+                    <div class="product-content">
+                        <span class="product-category">Robe</span>
+                        <h3 class="product-name">Robe Bohème Colorée</h3>
+                        <p class="product-description">Style bohème vibrant et confortable</p>
+                        <div class="product-price">$59.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (203 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="blousons">
+                    <div class="product-image"><img src="../images/Blouson_Cuir_Premium.png" alt="Blouson Cuir Premium"></div>
+                    <div class="product-content">
+                        <span class="product-category">Blouson</span>
+                        <h3 class="product-name">Blouson Cuir Premium</h3>
+                        <p class="product-description">Style classique, matière de qualité</p>
+                        <div class="product-price">$99.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (94 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="blousons">
+                    <div class="product-image"><img src="../images/Blouson_Bomber.png" alt="Blouson Bomber"></div>
+                    <div class="product-content">
+                        <span class="product-category">Blouson</span>
+                        <h3 class="product-name">Blouson Bomber</h3>
+                        <p class="product-description">Style urbain moderne</p>
+                        <div class="product-price">$69.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (156 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-category="blousons">
+                    <div class="product-image"><img src="../images/Blouson_Imperméable.png" alt="Blouson Imperméable"></div>
+                    <div class="product-content">
+                        <span class="product-category">Blouson</span>
+                        <h3 class="product-name">Blouson Imperméable</h3>
+                        <p class="product-description">Protection contre le froid et l'eau</p>
+                        <div class="product-price">$79.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (212 avis)</div>
+                        <button class="btn-add-cart">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>À Propos</h4>
+                <ul>
+                    <li><a href="about.html">Notre Histoire</a></li>
+                    <li><a href="#">Nos Valeurs</a></li>
+                    <li><a href="#">Carrières</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Produits</h4>
+                <ul>
+                    <li><a href="products.html">Tous les Produits</a></li>
+                    <li><a href="#">Nouveautés</a></li>
+                    <li><a href="#">Soldes</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Nous Contacter</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Politiques de Retour</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Suivez-Nous</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 moda shop. Tous droits réservés.</p>
+            <p>Politique de Confidentialité | Conditions d'Utilisation</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Mon Script -->
+    <script src="../js/script.js"></script>
+    
+    <script>
+        // Toggle menu mobile
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Fermer le menu lors du clic sur un lien
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
